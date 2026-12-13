@@ -26,7 +26,7 @@ A browser-based prototype continuing the Student Directory created for Task 2 Su
 
 ## Run locally
 
-1. Install Python 3 if it is not already installed.
+1. Install Python 3 if it is not already installe.d.
 2. Open a terminal in this folder.
 3. Run `py -m http.server 8000` on Windows (or `python -m http.server 8000`).
 4. Open `http://localhost:8000` in a browser.
